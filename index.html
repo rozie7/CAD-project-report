@@ -1,244 +1,256 @@
+
+
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>약속(Yaksok) 프로젝트</title>
-
-<style>
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: Arial, "Malgun Gothic", sans-serif;
-    background: #f4f7fb;
-    color: #263445;
-    line-height: 1.8;
-}
-
-header {
-    background: linear-gradient(135deg, #243b55, #426b8c);
-    color: white;
-    padding: 75px 20px;
-    text-align: center;
-}
-
-header h1 {
-    font-size: 42px;
-    margin-bottom: 10px;
-}
-
-header p {
-    font-size: 18px;
-}
-
-.container {
-    max-width: 950px;
-    margin: 40px auto;
-    padding: 0 20px;
-}
-
-section {
-    background: white;
-    padding: 30px;
-    margin-bottom: 25px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
-}
-
-h2 {
-    color: #294f70;
-    border-bottom: 2px solid #e5edf5;
-    padding-bottom: 10px;
-}
-
-h3 {
-    color: #426b8c;
-}
-
-ul {
-    padding-left: 25px;
-}
-
-li {
-    margin-bottom: 10px;
-}
-
-a {
-    color: #2674bd;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.profile {
-    background: #edf4fa;
-    padding: 20px;
-    border-radius: 8px;
-}
-
-footer {
-    background: #243b55;
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rose Wairimu | Project Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f8fc;
+      color: #202438;
+      line-height: 1.7;
+    }
+    header {
+      background: #171b35;
+      color: white;
+      padding: 75px 20px;
+      text-align: center;
+    }
+    header .tag {
+      color: #a9b5ff;
+      letter-spacing: 3px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    header h1 { font-size: clamp(34px, 7vw, 58px); margin: 15px 0; }
+    header p { color: #d8dcf2; max-width: 650px; margin: auto; }
+    nav {
+      background: white;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 12px #18204412;
+    }
+    nav a {
+      color: #343b63;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+    main { max-width: 950px; margin: auto; padding: 35px 20px; }
+    section {
+      background: white;
+      padding: 30px;
+      margin: 25px 0;
+      border-radius: 18px;
+      box-shadow: 0 5px 25px #1820440b;
+    }
+    h2 { color: #343b78; margin-bottom: 16px; font-size: 25px; }
+    h3 { margin: 18px 0 8px; color: #343b63; }
+    .subtitle { color: #747b91; margin-bottom: 15px; }
+    .highlight {
+      background: #f0f2ff;
+      border-left: 4px solid #6978d9;
+      padding: 17px;
+      border-radius: 8px;
+      margin: 15px 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 15px;
+    }
+    .item {
+      background: #f7f8fc;
+      padding: 18px;
+      border-radius: 12px;
+    }
+    .item h3 { margin-top: 0; }
+    ul { padding-left: 22px; }
+    li { margin: 7px 0; }
+    .tags { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 12px; }
+    .tag-item {
+      background: #eef0ff;
+      color: #414d9b;
+      padding: 7px 13px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+    a.button {
+      display: inline-block;
+      background: #4d5bc0;
+      color: white;
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 8px;
+      margin: 8px 7px 0 0;
+      font-weight: bold;
+    }
+    a.button:hover { background: #343f98; }
+    footer {
+      background: #171b35;
+      color: #d8dcf2;
+      text-align: center;
+      padding: 28px;
+      margin-top: 45px;
+      font-size: 14px;
+    }
+    @media (max-width: 600px) {
+      nav a { margin: 0 6px; font-size: 12px; }
+      section { padding: 22px; }
+    }
+  </style>
 </head>
 
 <body>
 
 <header>
-    <h1>약속 (Yaksok)</h1>
-    <p>AI 기반 복약 일정 관리 및 약 정보 안내 서비스</p>
-    <p>창의적공학설계 팀 프로젝트</p>
+  <div class="tag">COMPUTER SCIENCE & ENGINEERING</div>
+  <h1>Rose Wairimu</h1>
+  <p>
+    안녕하세요. 로즈 와이리무입니다.<br>
+    새로운 기술을 배우고 실제 문제를 해결하는 프로젝트를 통해
+    성장하고 있는 컴퓨터공학 전공 학생입니다.
+  </p>
 </header>
 
-<div class="container">
+<nav>
+  <a href="#about">소개</a>
+  <a href="#project">프로젝트</a>
+  <a href="#contribution">담당 역할</a>
+  <a href="#skills">기술</a>
+  <a href="#reflection">배운 점</a>
+</nav>
 
-<section>
-    <h2>1. 프로젝트 소개</h2>
+<main>
+
+  <section id="about">
+    <h2>About Me | 자기소개</h2>
     <p>
-        약속(Yaksok)은 사용자가 약과 영양제를 정해진 시간에
-        복용할 수 있도록 도와주는 AI 기반 복약 일정 관리 및
-        약 정보 안내 서비스입니다.
+      컴퓨터공학을 공부하며 프로그래밍과 소프트웨어 개발에 관심을 가지고 있습니다.
+      프로젝트를 통해 배운 내용을 직접 구현하고, 문제를 해결하는 경험을 쌓고 있습니다.
     </p>
-    <p>
-        약 복용 시간을 잊어버리거나 약물 정보를 이해하기 어려워하는
-        사용자를 위해 복약 관리의 편의성을 높이고,
-        약에 관한 정보를 보다 쉽고 안전하게 확인할 수 있도록
-        개발하였습니다.
-    </p>
-</section>
+    <div class="highlight">
+      <strong>관심 분야</strong><br>
+      Python 프로그래밍, 자동화 시스템, AI 활용, 소프트웨어 개발
+    </div>
+  </section>
 
-<section>
-    <h2>2. 주요 기능</h2>
+  <section id="project">
+    <h2>Featured Project | 주요 프로젝트</h2>
+    <p class="subtitle">약속 (Yaksok) — 복약 알림 및 AI 약 정보 안내 서비스</p>
 
-    <h3>복약 일정 설정</h3>
-    <p>
-        달력을 통해 약 이름, 복용 기간, 하루 복용 횟수 및 시간을
-        등록하고 관리할 수 있습니다.
-    </p>
-
-    <h3>자동 복약 알림</h3>
-    <p>
-        정해진 복용 시간에 Discord를 통해
-        자동으로 복약 알림을 전송합니다.
-    </p>
-
-    <h3>약 검색</h3>
-    <p>
-        제품명이나 성분으로 약을 검색하고
-        AI를 통해 약 정보를 쉽게 이해할 수 있습니다.
-    </p>
-
-    <h3>사진으로 약 알아보기</h3>
-    <p>
-        약 사진을 촬영하거나 업로드하면 AI가 약 이름을 인식하고,
-        사용자가 확인한 후 약 정보를 안내합니다.
-    </p>
-
-    <h3>DUR API 연동</h3>
-    <p>
-        공공데이터포털의 DUR(의약품안전사용서비스) API를 활용하여
-        병용금기 정보를 조회하고 안내합니다.
-    </p>
-</section>
-
-<section>
-    <h2>3. 개인 담당 역할</h2>
-
-    <div class="profile">
-        <p><strong>이름:</strong> 로즈 와이리무</p>
-        <p><strong>담당 역할:</strong> Discord 알림 시스템 개발</p>
+    <div class="highlight">
+      정해진 시간에 Discord로 복용 알림을 보내고,
+      의약품 데이터를 바탕으로 약 정보를 쉽게 이해할 수 있도록
+      안내하는 서비스입니다. GitHub Actions를 활용하여
+      별도의 상시 서버 없이 자동 알림을 실행하도록 설계했습니다.
     </div>
 
-    <h3>Discord 알림 모듈 개발</h3>
+    <h3>프로젝트의 주요 기능</h3>
+    <div class="grid">
+      <div class="item">
+        <h3>💊 복약 일정 관리</h3>
+        <p>사용자가 약 이름, 복용 기간, 횟수 및 시간을 등록하고 관리할 수 있습니다.</p>
+      </div>
+      <div class="item">
+        <h3>🔔 자동 복약 알림</h3>
+        <p>Discord를 통해 정해진 복용 시간에 알림을 전달합니다.</p>
+      </div>
+      <div class="item">
+        <h3>🔎 약 정보 검색</h3>
+        <p>약 이름이나 성분을 검색하고 관련 정보를 쉽게 확인할 수 있습니다.</p>
+      </div>
+      <div class="item">
+        <h3>📷 사진으로 약 찾기</h3>
+        <p>사진에서 약 이름을 인식한 후 사용자가 확인하고 정보를 조회할 수 있습니다.</p>
+      </div>
+    </div>
+
+    <h3>프로젝트 링크</h3>
+    <a class="button"
+       href="https://github.com/jungseunghyun0415/yaksok"
+       target="_blank" rel="noopener">
+       팀 프로젝트 GitHub 저장소
+    </a>
+    <a class="button"
+       href="https://github.com/rozie7/CAD-project-report"
+       target="_blank" rel="noopener">
+       개인 GitHub 보고서
+    </a>
+  </section>
+
+  <section id="contribution">
+    <h2>My Contribution | 개인 담당 역할</h2>
+    <p class="subtitle">Discord 알림 시스템 개발</p>
+
     <p>
-        discord_notify.py 파일을 작성하여 Discord Webhook을
-        이용한 복약 알림 전송 기능을 구현하였습니다.
+      프로젝트에서 Discord Webhook을 활용한 복약 알림 기능 개발을 담당했습니다.
+      사용자가 복용 시간을 쉽게 확인하고 알림 내용을 이해할 수 있도록
+      메시지 구성과 알림 전송 기능을 구현했습니다.
     </p>
 
-    <h3>알림 문구 개선</h3>
-    <p>
-        약 이름, 복용 시간 및 복약 안내 내용을 포함하여
-        사용자가 알림을 쉽게 이해할 수 있도록 메시지 형식을 개선하였습니다.
-    </p>
-
-    <h3>알림 수신 테스트</h3>
-    <p>
-        test_notification.py를 활용하여 Discord 알림 기능을 테스트하고,
-        Webhook URL 설정 및 Python 모듈 경로 관련 오류를 수정하였습니다.
-    </p>
-
-    <h3>자동 알림 기능 연동</h3>
-    <p>
-        reminder_runner.py를 통해 복약 일정에 따른 알림 실행 기능을
-        구현하고 GitHub Actions 자동 실행 환경과 연동하였습니다.
-    </p>
-</section>
-
-<section>
-    <h2>4. 프로그램 실행 환경</h2>
+    <h3>주요 작업</h3>
     <ul>
-        <li>Python 환경 및 필요한 라이브러리</li>
-        <li>Gemini AI API</li>
-        <li>공공데이터포털 DUR API</li>
-        <li>Discord Webhook</li>
-        <li>GitHub Actions</li>
+      <li><strong>discord_notify.py:</strong> Discord Webhook을 이용한 알림 전송 기능 구현</li>
+      <li><strong>알림 메시지 구성:</strong> 약 이름, 복용 시간 및 안내 내용을 포함하도록 메시지 구성</li>
+      <li><strong>test_notification.py:</strong> Discord 알림 전송 테스트 코드 작성 및 확인</li>
+      <li><strong>reminder_runner.py:</strong> 복용 일정에 따라 알림을 실행하는 기능 개발 및 연동</li>
+      <li><strong>GitHub Actions 연동:</strong> 자동 실행 환경에서 알림 기능이 동작하도록 협업 및 테스트</li>
     </ul>
-</section>
 
-<section>
-    <h2>5. 느낀 점 및 향후 개선 사항</h2>
-    <p>
-        이번 프로젝트를 통해 Python을 활용한 기능 개발뿐만 아니라
-        외부 서비스와 프로그램을 연동하는 방법을 배울 수 있었습니다.
-    </p>
-    <p>
-        특히 Discord Webhook을 활용한 복약 알림 기능을 구현하면서
-        API와 Webhook의 활용 방법을 이해하게 되었습니다.
-        또한 오류를 직접 확인하고 수정하는 과정에서
-        문제 해결 능력과 디버깅의 중요성을 배웠습니다.
-    </p>
+    <div class="highlight">
+      <strong>개발 과정에서 해결한 문제</strong><br>
+      Discord Webhook URL 설정 오류와 Python 모듈 경로 문제 등을
+      확인하고 수정했습니다. 실제 Discord 채널에서 알림이 정상적으로
+      전달되는지 테스트했습니다.
+    </div>
+  </section>
 
-    <h3>향후 개선 사항</h3>
+  <section id="skills">
+    <h2>Technical Skills | 활용 기술</h2>
+    <p class="subtitle">프로젝트에서 사용하거나 경험한 기술</p>
+    <div class="tags">
+      <span class="tag-item">Python</span>
+      <span class="tag-item">Discord Webhook</span>
+      <span class="tag-item">Git & GitHub</span>
+      <span class="tag-item">GitHub Actions</span>
+      <span class="tag-item">API Integration</span>
+      <span class="tag-item">AI Integration</span>
+    </div>
+  </section>
+
+  <section id="reflection">
+    <h2>What I Learned | 프로젝트를 통해 배운 점</h2>
+    <p>
+      이번 프로젝트를 통해 Python으로 기능을 구현하는 것뿐만 아니라
+      외부 서비스와 연동하고 자동화 시스템을 구성하는 과정을 경험했습니다.
+    </p>
     <ul>
-        <li>이메일 및 모바일 푸시 알림 기능 추가</li>
-        <li>사용자 맞춤형 알림 시간 및 방식 설정</li>
-        <li>알림 전송 실패 시 자동 재전송 기능 개선</li>
-        <li>자동 실행 및 테스트 환경 개선</li>
+      <li>Discord Webhook을 활용한 외부 서비스 연동</li>
+      <li>Python 모듈 및 환경 설정 오류 해결</li>
+      <li>GitHub를 이용한 협업과 코드 관리</li>
+      <li>실제 알림 전송 테스트와 디버깅 경험</li>
     </ul>
-</section>
-
-<section>
-    <h2>6. 프로젝트 저장소</h2>
-    <p>
-        프로젝트의 소스 코드와 자세한 내용을 아래 GitHub
-        저장소에서 확인할 수 있습니다.
+    <p style="margin-top: 15px;">
+      앞으로도 다양한 프로젝트를 통해 프로그래밍 실력을 향상시키고
+      실제 문제를 해결할 수 있는 개발자로 성장하고 싶습니다.
     </p>
+  </section>
 
-    <p>
-        <a href="https://github.com/jungseunghyun0415/yaksok"
-           target="_blank">
-           약속(Yaksok) 프로젝트 저장소
-        </a>
-    </p>
-
-    <p>
-        <a href="https://github.com/rozie7/CAD-project-report"
-           target="_blank">
-           개인 GitHub 프로젝트 보고서
-        </a>
-    </p>
-</section>
-
-</div>
+</main>
 
 <footer>
-    <p>2026학년도 창의적공학설계</p>
-    <p>약속(Yaksok) 팀 프로젝트</p>
+  <p>Rose Wairimu | Computer Science & Engineering</p>
+  <p>Project Portfolio · 2026</p>
 </footer>
 
 </body>
